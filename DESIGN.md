@@ -41,7 +41,12 @@ Logo file is untouched and always sits on a light ground.
 ## Space, shape, motion
 - Space: 4, 8, 12, 16, 24, 32, 48, 64, 96, 128
 - Radii: 4 (controls), 14 (signs; the inset border is 8). No pills, no shadows, no gradients for colour.
-- Motion: the lit arrow draws from trunk to tip (350ms); road dashes are laid as you scroll. Both off for reduced motion.
+- Motion (revised 2026-12-23, the user found scrolling too static). Everything moves as if you are driving the page:
+  - Home sign leans over you as you pass under it. Painted road words stretch as you approach.
+  - A car drives each road of steps with your scroll, laying the dashes and lighting each number it passes.
+  - The driver quote lights word by word. Headings arrive from the left, details from the right. Sign panels stand up. The report fills in and its stamp lands.
+  - Arrows grow out of the trunk when a page opens.
+  - `components/Motion.tsx` drives it with no library. Off for reduced motion, and the page is complete without JavaScript.
 
 ## Bans
 No cream, no small spaced capitals above headings, no numbered cards, no icon cards, no stock drivers, no Yango logo, no invented figures.

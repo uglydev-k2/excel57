@@ -15,7 +15,7 @@ export function Junction({ active, labels = false }: { active?: RouteKey; labels
   return (
     <svg className="junction" viewBox={labels ? "60 -290 1080 560" : "0 0 1200 270"} aria-hidden="true" focusable="false">
       <g className="j-base">
-        {X.map((x) => <path key={x} d={branch(x, top)} />)}
+        {X.map((x) => <path key={x} d={branch(x, top)} pathLength={1} />)}
         {X.map((x) => <path key={x} d={head(x, top)} className="j-head" />)}
       </g>
       {routes.map((r, i) => (

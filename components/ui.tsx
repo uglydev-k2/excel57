@@ -22,20 +22,30 @@ export function PageSign({ title, lead, active, side, children }: { title: strin
   );
 }
 
+/** Seen from above, nose to the right. CSS turns it for vertical roads. */
+const Car = () => (
+  <svg className="car" viewBox="0 0 88 44" width="88" height="44">
+    <rect x="2" y="3" width="84" height="38" rx="13" className="body" />
+    <path d="M56 8Q67 22 56 36L48 33V11Z M22 11V33L15 35Q10 22 15 9Z M25 7H46L44 10H27Z M25 37H46L44 34H27Z" className="glass" />
+    <path d="M79 7L85 12V16L78 11Z M79 37L85 32V28L78 33Z" className="lamp" />
+  </svg>
+);
+
 export type Step = { title: string; text: string };
 
 /** A real sequence, with the step numbers painted on the road. */
 export function RoadSteps({ steps, vertical = false }: { steps: Step[]; vertical?: boolean }) {
   return (
-    <div className={vertical ? "road road-v" : "road"}>
-      <ol style={{ "--n": steps.length } as React.CSSProperties}>
+    <div className={vertical ? "road road-v" : "road"} data-drive={vertical ? "roadv" : "road"} style={{ "--n": steps.length } as React.CSSProperties}>
+      <ol>
         {steps.map((s, i) => (
-          <li key={s.title}>
+          <li key={s.title} style={{ "--i": i } as React.CSSProperties}>
             <span className="painted" aria-hidden="true">{i + 1}</span>
             <div><h3>{s.title}</h3><p>{s.text}</p></div>
           </li>
         ))}
       </ol>
+      <div className="drive-lane" aria-hidden="true"><Car /></div>
     </div>
   );
 }
