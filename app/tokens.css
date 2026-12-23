@@ -1,0 +1,18 @@
+:root {
+  --ground: #e4e7eb; --paper: #ffffff; --text: #1c1b21; --muted: #50505a;
+  --sign: #2f1b4b; --sign-deep: #211235; --on-sign: #ffffff; --on-sign-soft: #d6cfe2;
+  --action: #c42e57; --action-press: #a3234a; --route: #e8476f;
+  --asphalt: #2b2c31; --steel: #8b909b; --field: #767b87; --rule: #cfd3da;
+  --danger: #b3203f; --ok: #1f6b45;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --s7: 48px; --s8: 64px; --s9: 96px; --s10: 128px;
+  --r-control: 4px; --r-sign: 14px; --r-inset: 8px;
+
+  --t-small: .9375rem; --t-body: 1.0625rem; --t-lead: 1.25rem; --t-h3: 1.625rem;
+  --t-h2: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem);
+  --t-h1: clamp(2.875rem, 1.9rem + 4.2vw, 5.5rem);
+  --t-sign: clamp(2rem, 1rem + 2.4vw, 3.25rem);
+
+  --page: 1320px; --gutter: clamp(16px, 4vw, 48px);
+}
